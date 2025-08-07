@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberSafe | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    
+    <script>
+  // Check for query param
+  const urlParams = new URLSearchParams(window.location.search);
+  const status = urlParams.get('status');
+
+  if (status === 'success') {
+    alert('Message sent successfully!');
+  } else if (status === 'error') {
+    alert('Something went wrong. Please try again.');
+  }
+</script>
+
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">Cyber<span>Safe</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="userLogin.html">Report Crime</a></li>
+                    <li><a href="types.html">Crime Types</a></li>
+                    <li><a href="prevention.html">Prevention</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="userLogin.html">Login</a></li>
+                    <li><a href="index.html" >Sign Up</a></li>
+                    <li><a href="searchCrime.jsp">Search Crime</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Contact Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <h1>Contact CyberSafe</h1>
+            <p>Reach out to us with questions, concerns, or feedback.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-form">
+                    <h2>Send Us a Message</h2>
+                    <form action="ContectForm" method="post">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="mobile">Phone no.</label>
+                            <input type="mobile" id="mobile" name="phone" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="6" name="message" required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <button type="submit" class="btn btn-primary">Send Message</button>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="contact-info">
+                    <h2>Other Ways to Reach Us</h2>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h3>Phone</h3>
+                            <p>General Inquiries: <a href="tel:+18002937723">1-800-CYBER-SAFE</a></p>
+                            <p>Emergency Hotline: <a href="tel:+18002937723">1-800-CYBER-911</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h3>Email</h3>
+                            <p>General: <a href="mailto:info@cybersafe.org">info@cybersafe.org</a></p>
+                            <p>Support: <a href="mailto:support@cybersafe.org">support@cybersafe.org</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <div class="info-icon">🏢</div>
+                        <div class="info-content">
+                            <h3>Headquarters</h3>
+                            <p>123 Cybersecurity Avenue</p>
+                            <p>Tech City, TC 10001</p>
+                            <p>United States</p>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-icon">f</a>
+                        <a href="#" class="social-icon">t</a>
+                        <a href="#" class="social-icon">in</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Quick answers to common questions</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <h3>How long does it take to process a report?</h3>
+                    <p>We aim to review all reports within 24 hours. Complex cases may take longer to investigate fully.</p>
+                </div>
+                
+                <div class="faq-card">
+                    <h3>Will I be updated on my report's progress?</h3>
+                    <p>If you provide contact information, we'll send updates at major milestones in the investigation.</p>
+                </div>
+                
+                <div class="faq-card">
+                    <h3>Can I report crimes from other countries?</h3>
+                    <p>Yes, we work with international partners to address cybercrime globally.</p>
+                </div>
+                
+                <div class="faq-card">
+                    <h3>Is there a cost to file a report?</h3>
+                    <p>No, our reporting service is completely free to use.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>CyberSafe</h3>
+                    <p>Dedicated to fighting cybercrime and making the internet safer for everyone.</p>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Data Protection</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 CyberSafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
